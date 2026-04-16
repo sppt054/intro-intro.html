@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>周德知校長｜新竹縣湖口國小</title>
+  <meta name="description" content="新竹縣湖口國小周德知校長自我介紹、教育理念、學經歷與校務經營重點。" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root{
+      --primary-50:#eef8ff;
+      --primary-100:#d8edff;
+      --primary-200:#b7ddff;
+      --primary-300:#8ec7ff;
+      --primary-400:#5ea8f6;
+      --primary-500:#2f86d6;
+      --primary-600:#236fb7;
+      --primary-700:#1f5f99;
+      --primary-800:#1f507d;
+      --primary-900:#1e4367;
+      --accent:#ffcc70;
+      --bg:#f7fbff;
+      --paper:#ffffff;
+      --ink:#1f2d3d;
+      --muted:#5f7388;
+      --border:#d7e7f5;
+      --shadow:0 12px 32px rgba(31,80,125,.08),0 3px 10px rgba(31,80,125,.06);
+      --shadow-soft:0 8px 20px rgba(31,80,125,.05);
+      --radius-lg:24px;
+      --radius-md:16px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:"Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(900px 420px at 110% -10%, #dff1ff 0%, transparent 60%),
+        radial-gradient(680px 420px at -10% 15%, #eef7ff 0%, transparent 58%),
+        var(--bg);
+      line-height:1.75;
+    }
+    img{max-width:100%;display:block}
+    a{color:var(--primary-700);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .container{max-width:1180px;margin:0 auto;padding:24px 16px}
+
+    .hero{
+      background:
+        radial-gradient(1000px 460px at 10% -10%, rgba(255,255,255,.18) 0%, transparent 55%),
+        linear-gradient(135deg, var(--primary-800), var(--primary-600), var(--primary-500));
+      color:#fff;
+      box-shadow:var(--shadow);
+    }
+    .hero-inner{
+      max-width:1150px;
+      margin:0 auto;
+      padding:56px 18px 76px;
+      display:grid;
+      grid-template-columns:240px 1fr;
+      gap:28px;
+      align-items:center;
+    }
+    .photo-card{
+      background:rgba(255,255,255,.12);
+      border:1px solid rgba(255,255,255,.35);
+      border-radius:28px;
+      padding:10px;
+      box-shadow:0 14px 28px rgba(0,0,0,.16);
+      backdrop-filter:blur(6px);
+    }
+    .photo-card img{
+      width:100%;
+      aspect-ratio:1/1;
+      object-fit:cover;
+      border-radius:22px;
+      background:#fff;
+    }
+    .title{
+      margin:0;
+      font-size:clamp(2rem,4.8vw,3rem);
+      font-weight:800;
+      letter-spacing:.04em;
+      text-align:center;
+    }
+    .subtitle{
+      margin:12px auto 0;
+      max-width:760px;
+      font-size:1.08rem;
+      text-align:center;
+      color:rgba(255,255,255,.95);
+    }
+    .hero-badges{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:10px;
+      margin-top:18px;
+    }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 14px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.35);
+      background:rgba(255,255,255,.12);
+      color:#fff;
+      font-size:.95rem;
+    }
+    .hero-nav{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:10px;
+      margin-top:22px;
+    }
+    .hero-nav a{
+      color:#fff;
+      padding:10px 16px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.45);
+      background:rgba(255,255,255,.1);
+      box-shadow:0 6px 16px rgba(0,0,0,.12);
+    }
+    .hero-nav a:hover{
+      text-decoration:none;
+      background:rgba(255,255,255,.18);
+      transform:translateY(-1px);
+    }
+
+    .layout{
+      max-width:1180px;
+      margin:0 auto;
+      padding:22px 16px 36px;
+      display:grid;
+      grid-template-columns:320px 1fr;
+      gap:18px;
+    }
+    .sidebar,.section{
+      background:var(--paper);
+      border:1px solid var(--border);
+      border-radius:var(--radius-lg);
+      box-shadow:var(--shadow);
+    }
+    .sidebar{
+      padding:22px;
+      position:sticky;
+      top:14px;
+      height:fit-content;
+      background:linear-gradient(180deg,#ffffff,#f9fcff);
+    }
+    .side-title,.section-title{
+      margin:0 0 12px;
+      text-align:center;
+      font-size:1.45rem;
+      color:var(--primary-800);
+    }
+    .side-sub,.section-sub{
+      text-align:center;
+      color:var(--muted);
+      margin:0 0 14px;
+      font-size:.96rem;
+    }
+    .info-list{display:grid;gap:12px}
+    .info-item{
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:14px;
+      background:linear-gradient(180deg,#ffffff,#f8fbff);
+      box-shadow:var(--shadow-soft);
+    }
+    .info-item strong{display:block;color:var(--primary-800);margin-bottom:4px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+    .chip{
+      display:inline-flex;
+      align-items:center;
+      gap:6px;
+      padding:6px 11px;
+      border-radius:999px;
+      font-size:.88rem;
+      background:#eef6ff;
+      color:var(--primary-800);
+      border:1px solid #cfe2f7;
+    }
+
+    .content{display:grid;gap:18px}
+    .section{padding:24px}
+    .cards{display:grid;gap:14px}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    .card{
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:18px;
+      background:linear-gradient(180deg,#ffffff,#f9fcff);
+      box-shadow:var(--shadow-soft);
+    }
+    .card h3{
+      margin:0 0 8px;
+      color:var(--primary-800);
+      font-size:1.08rem;
+      text-align:center;
+    }
+    .timeline{display:grid;gap:12px}
+    .timeline-item{
+      position:relative;
+      padding:14px 16px 14px 20px;
+      border-left:4px solid var(--primary-400);
+      background:linear-gradient(180deg,#ffffff,#f8fbff);
+      border-radius:0 16px 16px 0;
+      border-top:1px solid var(--border);
+      border-right:1px solid var(--border);
+      border-bottom:1px solid var(--border);
+    }
+    .timeline-item h3{margin:0 0 4px;color:var(--primary-800);font-size:1.06rem}
+    .timeline-item p{margin:0;color:var(--muted)}
+
+    .highlight{
+      background:linear-gradient(135deg,#fff9ed,#fffef8);
+      border:1px solid #f5ddb0;
+    }
+
+    footer{
+      text-align:center;
+      color:var(--muted);
+      padding:10px 16px 28px;
+      font-size:.95rem;
+    }
+
+    @media (max-width: 980px){
+      .hero-inner{grid-template-columns:1fr; padding:42px 16px 62px}
+      .photo-card{max-width:260px;margin:0 auto}
+      .layout{grid-template-columns:1fr}
+      .sidebar{position:static}
+    }
+    @media (max-width: 760px){
+      .grid-2{grid-template-columns:1fr}
+      .section{padding:20px}
+      .title{font-size:2rem}
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="photo-card">
+        <img src="111.jpeg" alt="周德知校長照片" />
+      </div>
+      <div>
+        <h1 class="title">周德知校長｜新竹縣湖口國小</h1>
+        <p class="subtitle">以務實、創新、永續的教育思維，陪伴孩子自信展能、樂於學習，並與教師、家長及社區共同打造安全、友善、人文的校園。</p>
+        <div class="hero-badges">
+          <span class="badge"><i class="bi bi-mortarboard-fill"></i> 校長自我介紹</span>
+          <span class="badge"><i class="bi bi-people-fill"></i> 親師生共好</span>
+          <span class="badge"><i class="bi bi-stars"></i> 樂學展能</span>
+        </div>
+        <nav class="hero-nav" aria-label="頁面導覽">
+          <a href="#about">自我介紹</a>
+          <a href="#philosophy">教育理念</a>
+          <a href="#experience">學經歷</a>
+          <a href="#leadership">校務經營</a>
+          <a href="#contact">聯絡資訊</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <h2 class="side-title">校長名片</h2>
+      <p class="side-sub">溫暖領導・專業辦學・攜手共育</p>
+      <div class="info-list">
+        <div class="info-item">
+          <strong><i class="bi bi-person-badge"></i> 姓名</strong>
+          周德知校長
+        </div>
+        <div class="info-item">
+          <strong><i class="bi bi-buildings"></i> 服務學校</strong>
+          新竹縣湖口國民小學
+        </div>
+        <div class="info-item">
+          <strong><i class="bi bi-telephone"></i> 校內分機</strong>
+          168
+        </div>
+        <div class="info-item">
+          <strong><i class="bi bi-geo-alt"></i> 學校地址</strong>
+          30348 新竹縣湖口鄉湖口村 3 鄰八德路二段 182 號
+        </div>
+      </div>
+      <div style="height:16px"></div>
+      <div class="chips">
+        <span class="chip"><i class="bi bi-lightbulb"></i> 務實</span>
+        <span class="chip"><i class="bi bi-rocket-takeoff"></i> 創新</span>
+        <span class="chip"><i class="bi bi-tree"></i> 永續</span>
+        <span class="chip"><i class="bi bi-heart"></i> 友善校園</span>
+      </div>
+    </aside>
+
+    <div class="content">
+      <section id="about" class="section">
+        <h2 class="section-title">自我介紹</h2>
+        <p class="section-sub">以孩子為中心，凝聚校園與社區的教育力量</p>
+        <p>
+          我相信，教育是陪伴孩子成長與開展天賦的歷程。每一位孩子都有不同的個性、特質與潛能，需要透過理解、引導、啟發與鼓勵，逐步建立自信與能力。身為校長，我重視學校作為學習與成長的重要場域，也珍惜教師、家長與社區在教育歷程中的關鍵角色，期待透過合作共好的方式，營造一個讓孩子安心學習、多元展能、快樂成長的校園。
+        </p>
+      </section>
+
+      <section id="philosophy" class="section">
+        <h2 class="section-title">教育理念</h2>
+        <p class="section-sub">以專業、關懷與合作，成就每一位孩子</p>
+        <div class="cards grid-2">
+          <article class="card">
+            <h3><i class="bi bi-person-hearts"></i> 孩子是學習的主體</h3>
+            <p>尊重學生差異，重視基本能力、多元智能與未來關鍵能力的培養，讓孩子成為有能力、能思考、夠自信、懂生活的人。</p>
+          </article>
+          <article class="card">
+            <h3><i class="bi bi-easel2"></i> 教師是專業的引路人</h3>
+            <p>支持教師持續精進教學專業，透過共備、對話與合作，提供學生更適切、更有品質的學習引導。</p>
+          </article>
+          <article class="card">
+            <h3><i class="bi bi-house-heart"></i> 家長是重要教育夥伴</h3>
+            <p>重視親師溝通與家庭支持，建立信任合作關係，共同建構孩子健康、穩定、正向的成長環境。</p>
+          </article>
+          <article class="card">
+            <h3><i class="bi bi-globe-asia-australia"></i> 社區是共學共好的力量</h3>
+            <p>整合社區與專業資源，讓學校教育與在地連結，擴展學生視野，也讓校園成為具有人文溫度的學習共同體。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <h2 class="section-title">學經歷</h2>
+        <p class="section-sub">深耕教育現場，累積行政與校務領導經驗</p>
+        <div class="cards grid-2">
+          <article class="card">
+            <h3><i class="bi bi-book"></i> 學歷</h3>
+            <ul>
+              <li>省立新竹師範專科學校畢業</li>
+              <li>國立新竹師範學院在職進修學士畢業</li>
+              <li>國立新竹教育大學在職進修碩士班畢業</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3><i class="bi bi-briefcase"></i> 重要經歷</h3>
+            <ul>
+              <li>新竹縣竹北市竹仁國小：導師</li>
+              <li>新竹縣湖口鄉新湖國小：導師、兼任人事、組長、總務主任、學務主任、教務主任</li>
+              <li>新竹縣新埔鎮清水國小：校長</li>
+              <li>新竹縣橫山鄉橫山國小：校長</li>
+            </ul>
+          </article>
+        </div>
+        <div style="height:14px"></div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>教育現場歷練</h3>
+            <p>從班級導師到行政主管，長期深耕課程教學、學生事務、校園環境與行政協調。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>校長辦學經驗</h3>
+            <p>歷任清水國小、橫山國小校長，累積校務規劃、團隊領導、資源整合與學校特色發展經驗。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>持續精進與專業參與</h3>
+            <p>重視教育現場變化與學生需求，持續投入專業研習與校園支持工作。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="leadership" class="section">
+        <h2 class="section-title">校務經營重點</h2>
+        <p class="section-sub">打造安全、友善、樂學、人文的優質校園</p>
+        <div class="cards grid-2">
+          <article class="card highlight">
+            <h3><i class="bi bi-award"></i> 核心願景</h3>
+            <p>掌握教育核心價值，培育自信展能學童，讓孩子在學習中看見自己、肯定自己，也能穩健走向未來。</p>
+          </article>
+          <article class="card highlight">
+            <h3><i class="bi bi-shield-check"></i> 安全友善</h3>
+            <p>建構安全衛生環境，注重人文關懷與弱勢扶助，讓每位學生都能在被理解與被支持中成長。</p>
+          </article>
+          <article class="card">
+            <h3><i class="bi bi-journal-richtext"></i> 課程與教學</h3>
+            <p>聚焦課程教學品質，厚植學生基本能力，同時培養思考力、創造力、解決問題與團隊合作等關鍵素養。</p>
+          </article>
+          <article class="card">
+            <h3><i class="bi bi-people"></i> 親師社協力</h3>
+            <p>促進教師專業發展、強化親師生服務、整合社區資源，形成共同支持孩子成長的教育網絡。</p>
+          </article>
+          <article class="card">
+            <h3><i class="bi bi-laptop"></i> 資訊與未來力</h3>
+            <p>強化資訊與國際教育，拓展學生視野與未來競爭力，陪伴孩子面對快速變動的世界。</p>
+          </article>
+          <article class="card">
+            <h3><i class="bi bi-flower1"></i> 永續與美感</h3>
+            <p>推動節能環保、品格藝文與美感校園，讓學習環境兼具功能性、溫度感與永續精神。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2 class="section-title">聯絡資訊</h2>
+        <p class="section-sub">歡迎交流教育理念，攜手成就孩子的未來</p>
+        <div class="cards grid-2">
+          <article class="card">
+            <h3><i class="bi bi-building"></i> 學校資訊</h3>
+            <p>新竹縣湖口國民小學<br>30348 新竹縣湖口鄉湖口村 3 鄰八德路二段 182 號</p>
+          </article>
+          <article class="card">
+            <h3><i class="bi bi-telephone-forward"></i> 聯絡方式</h3>
+            <p>校長室分機：168<br>若需更新電子信箱或更多聯絡方式，可自行補入。</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div>歡迎依需求再調整配色、段落內容或加入更多榮譽事蹟與媒體連結。</div>
+  </footer>
+</body>
+</html>
